@@ -1,0 +1,45 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #6c6c6c;
+}
+
+/* padrão de seletores   */
+h1 {
+    color: blue;
+    background-color: yellow;
+}
+
+h2 {
+    font-size: 32px;
+    color: hotpink;
+}
+
+.section_class {
+    background-color: lightgray;
+    color: blueviolet;
+    font-weight: bolder;
+}
+
+.section_class h2 {
+    color: red;
+    border: 32px solid black;
+    padding: 16px;
+}
+
+#article_id {
+    color: purple;
+    background-color: lightblue;
+}
+
+/* seletores de atributo */
+a[title] {
+    color: white;
+    background-color: black;
+}
+
+a[href='https://github.com/marceloicampos'] {
+    color: green;
+    text-decoration: underline;
+}
