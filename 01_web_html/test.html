@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="description" content="Minha primeira página HTML" />
+        <meta name="author" content="Marcelo I. Campos" />
+        <meta http-equiv="X-UA-Compatible" content="ie=edge, pt-BR" />
+        <title>Primeira Página</title>
+    </head>
+    <body>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#contato">Contato</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+            </ul>
+        </nav>
+        <hr />
+        <h1>Olá, Mundo!</h1>
+        <h2>Segunda Heading</h2>
+        <h3>Terceira Heading</h3>
+        <h4>Quarta Heading</h4>
+        <h5>Quinta Heading</h5>
+        <h6>Sexta Heading</h6>
+        <p>Bem-vindo à minha primeira página HTML!</p>
+        <a href="https://github.com/marceloicampos" target="_blank">Link GitHub Marcelo</a>
+        <header>
+            <h1>Cabeçalho</h1>
+        </header>
+        <section>
+            <h2>Seção</h2>
+            <p>Este é o conteúdo da seção</p>
+        </section>
+        <article>
+            <h2>Artigo</h2>
+            <p>Este é o conteúdo do artigo</p>
+        </article>
+        <div>
+            <h2>Div</h2>
+            <p>Este é o conteúdo da div</p>
+        </div>
+        <ul>
+            <li>Item a</li>
+            <li>Item b</li>
+            <li>Item c</li>
+        </ul>
+        <ol>
+            <li>Item 1</li>
+            <li>Item 2</li>
+            <li>
+                Item 3
+                <ul>
+                    <li>Item 3.1</li>
+                    <li>Item 3.2</li>
+                </ul>
+            </li>
+        </ol>
+        <dl>
+            <dt>Termo 1</dt>
+            <dd>Definição do termo 1</dd>
+            <dt>Termo 2</dt>
+            <dd>Definição do termo 2</dd>
+        </dl>
+        <hr />
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Nome</th>
+                    <th>Email</th>
+                    <th>iD</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>John Doe</td>
+                    <td>john@example.com</td>
+                    <td>xcv1</td>
+                </tr>
+                <tr>
+                    <td>Mike Wilson</td>
+                    <td>mike@example.com</td>
+                    <td>sdf2</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="2">Total de Usuários</td>
+                    <td>2 usuários</td>
+                </tr>
+            </tfoot>
+        </table>
+        <hr />
+        <form action="" method="get">
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome" placeholder="Seu nome" />
+            <br />
+            <br />
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Seu e-mail" />
+            <br />
+            <br />
+            <label for="mensagem">Mensagem:</label>
+            <br />
+            <br />
+            <textarea name="mensagem" id="mensagem" placeholder="Área de texto"></textarea>
+            <br />
+            <br />
+            <input type="submit" value="Enviar" />
+        </form>
+        <hr />
+        <input type="button" value="Clique Aqui Input" onclick="alert('Você clicou no botão!')" />
+        <br />
+        <hr />
+        <button type="button" onclick="alert('Você clicou no botão!')">Clique Aqui Botão</button>
+        <br />
+        <hr />
+        <img src="https://picsum.photos/200" alt="imagem de teste" />
+    </body>
+</html>
