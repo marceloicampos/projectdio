@@ -6,15 +6,16 @@
         <meta name="description" content="Minha primeira página HTML" />
         <meta name="author" content="Marcelo I. Campos" />
         <meta http-equiv="X-UA-Compatible" content="ie=edge, pt-BR" />
+        <link rel="stylesheet" href="./test_style.css" />
         <title>Primeira Página</title>
     </head>
     <body>
         <nav>
             <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#sobre">Sobre</a></li>
-                <li><a href="#contato">Contato</a></li>
-                <li><a href="#servicos">Serviços</a></li>
+                <li><a title="nav" href="#home">Home</a></li>
+                <li><a title="nav" href="#sobre">Sobre</a></li>
+                <li><a title="nav" href="#contato">Contato</a></li>
+                <li><a title="nav" href="#servicos">Serviços</a></li>
             </ul>
         </nav>
         <hr />
@@ -30,11 +31,11 @@
                 <p>Bem-vindo à minha primeira página HTML!</p>
                 <a href="https://github.com/marceloicampos" target="_blank">Link GitHub Marcelo</a>
             </header>
-            <section>
+            <section class="section_class">
                 <h2>Seção</h2>
                 <p>Este é o conteúdo da seção</p>
             </section>
-            <article>
+            <article id="article_id">
                 <h2>Artigo</h2>
                 <p>Este é o conteúdo do artigo</p>
             </article>
