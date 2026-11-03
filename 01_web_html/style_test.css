@@ -1,0 +1,33 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #6c6c6c;
+}
+
+/* padrão de seletores   */
+h1 {
+    color: blue;
+    background-color: yellow;
+}
+
+.section_class {
+    color: red;
+    background-color: lightgray;
+}
+
+#article_id {
+    color: purple;
+    background-color: lightblue;
+}
+
+/* seletores de atributo */
+a[title] {
+    color: white;
+    background-color: black;
+}
+
+a[href='https://github.com/marceloicampos'] {
+    color: green;
+    text-decoration: underline;
+}
