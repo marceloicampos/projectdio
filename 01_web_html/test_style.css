@@ -10,7 +10,7 @@ body {
 .nav_flex {
     display: flex;
     flex-direction: row; /* main axis horizontal */
-    justify-content: space-around;
+    justify-content: space-between;
     padding-inline-start: 0;
     list-style: none;
 }
@@ -35,16 +35,24 @@ body {
     display: flex;
     align-items: flex-end; /*cross axis cima e baixo*/
     justify-content: left; /*main axis esq e direita*/
-    margin: 16px;
+    margin: 16px 0;
     width: 80px;
     height: 40px;
     background-color: #fff;
     font-weight: bolder;
     border: solid 4px black;
 }
+
+/* pseudo classes */
+
 .nav_item :hover {
     color: white;
     text-decoration: underline;
+    cursor: pointer;
+}
+
+.nav_item:nth-child(1) :hover {
+    background-color: green;
 }
 
 /* padrão de seletores   */
@@ -84,4 +92,14 @@ a[title] {
 a[href='https://github.com/marceloicampos'] {
     color: cyan;
     text-decoration: none;
+}
+
+/* Media Queries */
+@media (max-width: 384px) {
+    .nav_flex {
+        flex-direction: column;
+    }
+    .nav_item {
+        margin: 16px 0;
+    }
 }
