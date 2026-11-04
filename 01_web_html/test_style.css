@@ -5,6 +5,48 @@ body {
     background-color: #6c6c6c;
 }
 
+/* flexbox   */
+
+.nav_flex {
+    display: flex;
+    flex-direction: column; /* main axis vertical */
+    padding-inline-start: 0;
+    list-style: none;
+}
+
+.nav_item {
+    display: flex;
+    align-items: flex-start; /*main axis cima e baixo*/
+    justify-content: right; /*cross axis esq e direita*/
+    margin: 16px;
+    width: 80px;
+    height: 40px;
+    background-color: #333;
+    font-weight: bolder;
+    border: solid 4px black;
+}
+
+.flex {
+    display: flex;
+    flex-direction: row; /* main axis horizontal */
+    justify-content: space-around;
+}
+
+.flex_itens {
+    display: flex;
+    align-items: center; /*cross axis cima e baixo*/
+    justify-content: center; /*main axis esq e direita*/
+    width: 80px;
+    height: 40px;
+    background-color: #fff;
+    font-weight: bolder;
+    border: solid 4px black;
+}
+.nav_item :hover {
+    color: white;
+    text-decoration: underline;
+}
+
 /* padrão de seletores   */
 h1 {
     color: blue;
@@ -24,8 +66,8 @@ h2 {
 
 .section_class h2 {
     color: red;
-    border: 32px solid black;
-    padding: 16px;
+    border: 8px solid black;
+    padding: 8px;
 }
 
 #article_id {
@@ -35,11 +77,11 @@ h2 {
 
 /* seletores de atributo */
 a[title] {
-    color: white;
-    background-color: black;
+    color: tomato;
+    text-decoration: none;
 }
 
 a[href='https://github.com/marceloicampos'] {
-    color: green;
-    text-decoration: underline;
+    color: cyan;
+    text-decoration: none;
 }
