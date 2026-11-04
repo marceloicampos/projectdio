@@ -9,7 +9,8 @@ body {
 
 .nav_flex {
     display: flex;
-    flex-direction: column; /* main axis vertical */
+    flex-direction: row; /* main axis horizontal */
+    justify-content: space-around;
     padding-inline-start: 0;
     list-style: none;
 }
@@ -18,7 +19,6 @@ body {
     display: flex;
     align-items: flex-start; /*main axis cima e baixo*/
     justify-content: right; /*cross axis esq e direita*/
-    margin: 16px;
     width: 80px;
     height: 40px;
     background-color: #333;
@@ -28,14 +28,14 @@ body {
 
 .flex {
     display: flex;
-    flex-direction: row; /* main axis horizontal */
-    justify-content: space-around;
+    flex-direction: column; /* main axis vertical */
 }
 
 .flex_itens {
     display: flex;
-    align-items: center; /*cross axis cima e baixo*/
-    justify-content: center; /*main axis esq e direita*/
+    align-items: flex-end; /*cross axis cima e baixo*/
+    justify-content: left; /*main axis esq e direita*/
+    margin: 16px;
     width: 80px;
     height: 40px;
     background-color: #fff;
