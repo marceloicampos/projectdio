@@ -11,17 +11,17 @@
         <title>Primeira Página</title>
     </head>
     <body>
-        <nav>
-            <ul class="nav_flex">
-                <li class="nav_item"><a title="nav" href="#home">Home</a></li>
-                <li class="nav_item"><a title="nav" href="#sobre">Sobre</a></li>
-                <li class="nav_item"><a title="nav" href="#contato">Contato</a></li>
-                <li class="nav_item"><a title="nav" href="#servicos">Serviços</a></li>
-            </ul>
-        </nav>
-        <hr />
-        <main>
-            <header>
+        <header>
+            <nav>
+                <ul class="nav_flex">
+                    <li class="nav_item"><a title="nav" href="#home">Home</a></li>
+                    <li class="nav_item"><a title="nav" href="#sobre">Sobre</a></li>
+                    <li class="nav_item"><a title="nav" href="#contato">Contato</a></li>
+                    <li class="nav_item"><a title="nav" href="#servicos">Serviços</a></li>
+                </ul>
+            </nav>
+            <hr />
+            <hgroup>
                 <h1>Cabeçalho</h1>
                 <h1>Olá, Mundo!</h1>
                 <h2>Segunda Heading</h2>
@@ -29,9 +29,12 @@
                 <h4>Quarta Heading</h4>
                 <h5>Quinta Heading</h5>
                 <h6>Sexta Heading</h6>
-                <p>Bem-vindo à minha primeira página HTML!</p>
-                <a href="https://github.com/marceloicampos" target="_blank">Link GitHub Marcelo</a>
-            </header>
+            </hgroup>
+            <p>Bem-vindo à minha primeira página HTML!</p>
+            <a href="https://github.com/marceloicampos" target="_blank">Link GitHub Marcelo</a>
+            <time datetime="2026-10-11">Data da Postagem</time>
+        </header>
+        <main>
             <section class="section_class">
                 <h2>Seção</h2>
                 <p>Este é o conteúdo da seção</p>
@@ -40,14 +43,18 @@
                 <h2>Artigo</h2>
                 <p>Este é o conteúdo do artigo</p>
             </article>
+            <aside>
+                <h2>Aside</h2>
+                <p>Este é o conteúdo do aside</p>
+            </aside>
             <h2>Flexbox</h2>
             <div class="flex">
                 <div class="flex_itens">a</div>
                 <div class="flex_itens">b</div>
                 <div class="flex_itens">c</div>
             </div>
+            <h2>Div</h2>
             <div>
-                <h2>Div</h2>
                 <p>Este é o conteúdo da div</p>
             </div>
             <h2>Listas</h2>
@@ -73,7 +80,6 @@
                 <dt>Termo 2</dt>
                 <dd>Definição do termo 2</dd>
             </dl>
-            <hr />
             <h2>Tabelas</h2>
             <table border="1">
                 <thead>
@@ -102,7 +108,6 @@
                     </tr>
                 </tfoot>
             </table>
-            <hr />
             <h2>Formulários</h2>
             <section>
                 <form action="" method="get">
@@ -122,14 +127,11 @@
                     <br />
                     <input type="submit" value="Enviar" />
                 </form>
-                <hr />
             </section>
             <h2>Inputs e Botões</h2>
             <section>
                 <input type="button" value="Clique Aqui Input" onclick="alert('Você clicou no botão!')" />
-                <hr />
                 <button type="button" onclick="alert('Você clicou no botão!')">Clique Aqui Botão</button>
-                <hr />
             </section>
             <h2>Imagens</h2>
             <figure>
@@ -137,8 +139,13 @@
                 <figcaption>figura 1: imagem de teste</figcaption>
             </figure>
         </main>
+        <hr />
         <footer>
-            <p>&copy; 2023 Minha Página HTML. Todos os direitos reservados.</p>
+            <address>
+                <p>Para maiores informações, entre em contato conosco.</p>
+                <a href="#">Minha Página HTML</a>
+            </address>
+            <p>&copy; 2023. Todos os direitos reservados.</p>
         </footer>
     </body>
 </html>
