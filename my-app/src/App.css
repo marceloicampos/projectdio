@@ -7,6 +7,15 @@
     pointer-events: none;
 }
 
+.App-button {
+    margin-top: 16px;
+    padding: 16px 32px;
+    font-weight: bolder;
+    color: crimson;
+    border-radius: 16px;
+    background-color: #61dafb;
+}
+
 @media (prefers-reduced-motion: no-preference) {
     .App-logo {
         animation: App-logo-spin infinite 20s linear;
