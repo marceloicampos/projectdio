@@ -14,6 +14,9 @@ function App() {
                 <a className="App-link" href="https://reactjs.org" target="_blank" rel="noopener noreferrer">
                     Learn React App
                 </a>
+                <a className="App-link" href="/sobre_mim">
+                    Sobre mim
+                </a>
                 <Mensagem />
                 <Button title="Clique Aqui" />
             </header>

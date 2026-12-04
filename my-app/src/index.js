@@ -2,12 +2,21 @@ import React from 'react'
 import ReactDOM from 'react-dom/client'
 import './index.css'
 import App from './App'
+import SobreMim from './pages/SobreMim'
 import reportWebVitals from './reportWebVitals'
+
+// Rotas da aplicação: caminho da URL -> componente da página
+const routes = {
+    '/': App,
+    '/sobre_mim': SobreMim,
+}
+
+const Page = routes[window.location.pathname] ?? App
 
 const root = ReactDOM.createRoot(document.getElementById('root'))
 root.render(
     <React.StrictMode>
-        <App />
+        <Page />
     </React.StrictMode>
 )
 
